@@ -38,6 +38,7 @@ a {
   background-color: #ffffff;
   text-align: left;
   border-radius: 8px;
+  box-shadow: inset;
 }
 
 /* Main Section styles */
@@ -69,7 +70,7 @@ ul li {
   margin: 5px;
   list-style-position: inside;
   list-style-type: square;
-  border-radius: 8px;
+  border-radius: 0 8px 8px 0;
 }
 ul li:nth-child(odd) {
   background-color: #f9fafb;
@@ -134,21 +135,38 @@ table tr:hover {
 }
 
 .div4 {
-  margin: 15px;
+  margin: 15px 0;
   padding: 10px;
   border-radius: 8px;
   background-color: #f8fafc;
   border: 2px dashed #cdd2d6;
+  position: relative;
+  height: 200px;
 }
 .priDiv {
   background-color: #7c3aed;
+  color: #dbeafe;
+  border-radius: 8px;
+  padding: 10px;
+  position: absolute;
+  width: 200px;
+  height: 100px;
+  left: 20px;
+  top: 70px;
 }
 .secDiv {
   background-color: #059669;
+  color: #dbeafe;
+  border-radius: 8px;
+  padding: 10px;
+  position: absolute;
+  width: 200px;
+  height: 100px;
+  right: 20px;
+  top: 90px;
 }
-
-.ss {
-  height: 200px;
+.lastContainer {
+  margin-bottom: 100px;
 }
 
 /* Footer styles */
